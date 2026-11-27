@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://nlith-agency.netlify.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/about/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/services/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/service-single/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/works/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/work-single/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/blog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/blog-two/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/blog-three/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/blog-single/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/contact/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith-agency.netlify.app/founder/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>
